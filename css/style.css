@@ -1,0 +1,10 @@
+/* Utils */
+@import url('utils/variables.css');
+@import url('utils/reset.css');
+@import url('utils/responsive.css');
+
+/* Components */
+@import url('components/header.css');
+@import url('components/products.css');
+@import url('components/cart.css');
+@import url('components/product-modal.css');
